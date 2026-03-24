@@ -2,33 +2,34 @@ public class pet {
     public int hunger;
     public int size;
     public boolean canGrow(){
-        return true;
+        return (size < 50);
     }
     public String cry(){
-        return null;
+        return "baby is crying";
     }
     public String describe(){
-        return null;
+        return "baby is at the size: " + size;
     }
     public void feed(String food){
-
+    hunger= hunger + 20;
     }
     public String getHunger(){
-        return null;
+        return "baby is "+hunger/100 +"% full";
     }
     public void grow(){
-
+        size = size + 20;
     }
     protected boolean isGrown(){
-        return false;
+        return (size > 50);
     }
     public boolean isHungry(){
-        return true;
+        return (hunger < 40);
     }
     public void timePasses(){
+        hunger = hunger -20;
 
     }
     public String toString(){
-        return null;
+        return "this is baby";
     }
 }
